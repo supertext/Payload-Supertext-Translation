@@ -41,4 +41,5 @@ COPY --from=builder /app/public ./public
 COPY --from=builder /app/.next/standalone ./
 COPY --from=builder /app/.next/static ./.next/static
 EXPOSE 3000
+# nosemgrep: missing-user -- demo image only: the entrypoint prepares the Railway volume, which is owned by root
 CMD ["node", "server.js"]

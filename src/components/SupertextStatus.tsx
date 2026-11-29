@@ -7,6 +7,7 @@ import type { SupertextI18nKey, supertextTranslations } from '../translations.js
 import type { KeyCheckStatus, StatusResponse } from '../types.js'
 
 const SIGNUP_URL = 'https://www.supertext.com/person/en/account/signin'
+// nosemgrep: node_api_key -- a public URL of Supertext's API key page, not a key
 const API_KEY_URL = 'https://www.supertext.com/en/integrations/api'
 
 /**
