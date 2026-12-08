@@ -112,12 +112,12 @@ The script inlines Plugin Health 0.4's `config.json` (the dashboard address) int
 
 ### Supertext Plugin Health
 
-[Supertext Plugin Health](https://github.com/Supertext/Commando-Center-Supertext-Translation/tree/main/plugin-health) (`plugin-health/typescript` in the Commando Center repository) sends the version reports and the API key check result to the Supertext Commando Center and answers its reachability ping (`InstallationReporter`, `reportsEnabled()`, `reporterState()`, `pingResponse()`; see *Commando Center*). It has no dependencies and doesn't need the SDK: `src/reporting.ts` passes in the SDK's `SDK_VERSION` and a key checker built from the SDK's `checkApiKey()` and `apiKeyFingerprint`. Like the SDK, its sources are copied into `src/vendor/supertext-plugin-health/` (imported from `src/vendor/supertext-plugin-health/index.js`) and compiled with the plugin; `COMMIT` and `VERSION` name the commit and version. Never edit the copy: fix it in Commando-Center-Supertext-Translation/plugin-health and copy it again:
+[Supertext Plugin Health](https://github.com/Supertext/PluginHealth-Supertext-Translation/tree/main/plugin-health) (`plugin-health/typescript` in the Commando Center repository) sends the version reports and the API key check result to the Supertext Commando Center and answers its reachability ping (`InstallationReporter`, `reportsEnabled()`, `reporterState()`, `pingResponse()`; see *Commando Center*). It has no dependencies and doesn't need the SDK: `src/reporting.ts` passes in the SDK's `SDK_VERSION` and a key checker built from the SDK's `checkApiKey()` and `apiKeyFingerprint`. Like the SDK, its sources are copied into `src/vendor/supertext-plugin-health/` (imported from `src/vendor/supertext-plugin-health/index.js`) and compiled with the plugin; `COMMIT` and `VERSION` name the commit and version. Never edit the copy: fix it in PluginHealth-Supertext-Translation/plugin-health and copy it again:
 
 ```bash
 scripts/vendor-plugin-health.sh plugin-health-v0.4.0   # a release tag
 scripts/vendor-plugin-health.sh                        # latest main of the Commando Center repository
-PLUGIN_HEALTH_DIR=../Commando-Center-Supertext-Translation scripts/vendor-plugin-health.sh   # a local clone
+PLUGIN_HEALTH_DIR=../PluginHealth-Supertext-Translation scripts/vendor-plugin-health.sh   # a local clone
 ```
 
 Then run typecheck, tests and build, and note the update in `CHANGELOG.md`.
@@ -141,7 +141,7 @@ Supertext accepts exactly the codes of its `GET features` list (the SDK's `Langu
 
 ### Commando Center (version reports, API key check, ping)
 
-The protocol is Supertext Plugin Health's (`InstallationReporter`, `pingResponse`, `reporterState`, `reportsEnabled`; Commando-Center-Supertext-Translation → `docs/DEVELOPER.md` → *Report protocol*); the key check is the SDK's `checkApiKey()` with `apiKeyFingerprint`, passed in as the reporter's key checker (the SDK client gets the plugin's API address and User-Agent). `src/reporting.ts` only supplies what Payload knows:
+The protocol is Supertext Plugin Health's (`InstallationReporter`, `pingResponse`, `reporterState`, `reportsEnabled`; PluginHealth-Supertext-Translation → `docs/DEVELOPER.md` → *Report protocol*); the key check is the SDK's `checkApiKey()` with `apiKeyFingerprint`, passed in as the reporter's key checker (the SDK client gets the plugin's API address and User-Agent). `src/reporting.ts` only supplies what Payload knows:
 
 - **Options:** `plugin.name` = `Payload-Supertext-Translation` (the GitHub repo name), `plugin.version` from the plugin's `package.json` (`src/versions.ts`: searched upwards from the module, else in `<cwd>/node_modules`, because Next.js bundles the plugin), `system` = `Payload` and the version of the app's `payload` package, runtime from Plugin Health, `sdkVersion` = the SDK's `SDK_VERSION`, `siteUrl` = `config.serverURL`, else the request's `x-forwarded-host`/`host` (and `x-forwarded-proto`), `callbackUrl` = `<siteUrl><routes.api>/supertext/ping`.
 - **Setting:** the `versionReports` option (default on); `SUPERTEXT_VERSION_REPORTS` wins (`reportsEnabled`). `SUPERTEXT_REPORT_URL` points reports elsewhere (tests, screenshots).
