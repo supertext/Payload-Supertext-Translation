@@ -471,6 +471,7 @@ export interface SupertextSetting {
           | 'de-CH'
           | 'el'
           | 'hu'
+          | 'id'
           | 'it-IT'
           | 'it-CH'
           | 'ja'
@@ -479,6 +480,7 @@ export interface SupertextSetting {
           | 'pl'
           | 'pt-BR'
           | 'pt-PT'
+          | 'ro'
           | 'rm'
           | 'ru'
           | 'sr-Cyrl'
@@ -489,7 +491,9 @@ export interface SupertextSetting {
           | 'sv'
           | 'gsw-u-sd-chbe'
           | 'gsw-u-sd-chzh'
+          | 'th'
           | 'tr'
+          | 'vi'
         )
       | null;
     l_en_tone?: ('default' | 'more' | 'less') | null;
@@ -517,6 +521,7 @@ export interface SupertextSetting {
           | 'de-CH'
           | 'el'
           | 'hu'
+          | 'id'
           | 'it-IT'
           | 'it-CH'
           | 'ja'
@@ -525,6 +530,7 @@ export interface SupertextSetting {
           | 'pl'
           | 'pt-BR'
           | 'pt-PT'
+          | 'ro'
           | 'rm'
           | 'ru'
           | 'sr-Cyrl'
@@ -535,7 +541,9 @@ export interface SupertextSetting {
           | 'sv'
           | 'gsw-u-sd-chbe'
           | 'gsw-u-sd-chzh'
+          | 'th'
           | 'tr'
+          | 'vi'
         )
       | null;
     l_de_CH_tone?: ('default' | 'more' | 'less') | null;
@@ -563,6 +571,7 @@ export interface SupertextSetting {
           | 'de-CH'
           | 'el'
           | 'hu'
+          | 'id'
           | 'it-IT'
           | 'it-CH'
           | 'ja'
@@ -571,6 +580,7 @@ export interface SupertextSetting {
           | 'pl'
           | 'pt-BR'
           | 'pt-PT'
+          | 'ro'
           | 'rm'
           | 'ru'
           | 'sr-Cyrl'
@@ -581,7 +591,9 @@ export interface SupertextSetting {
           | 'sv'
           | 'gsw-u-sd-chbe'
           | 'gsw-u-sd-chzh'
+          | 'th'
           | 'tr'
+          | 'vi'
         )
       | null;
     l_fr_CH_tone?: ('default' | 'more' | 'less') | null;
@@ -609,6 +621,7 @@ export interface SupertextSetting {
           | 'de-CH'
           | 'el'
           | 'hu'
+          | 'id'
           | 'it-IT'
           | 'it-CH'
           | 'ja'
@@ -617,6 +630,7 @@ export interface SupertextSetting {
           | 'pl'
           | 'pt-BR'
           | 'pt-PT'
+          | 'ro'
           | 'rm'
           | 'ru'
           | 'sr-Cyrl'
@@ -627,7 +641,9 @@ export interface SupertextSetting {
           | 'sv'
           | 'gsw-u-sd-chbe'
           | 'gsw-u-sd-chzh'
+          | 'th'
           | 'tr'
+          | 'vi'
         )
       | null;
     l_it_CH_tone?: ('default' | 'more' | 'less') | null;

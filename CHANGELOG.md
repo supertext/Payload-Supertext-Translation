@@ -4,6 +4,15 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Changed
+
+- Tested with Payload 3.95 (development setup and demo moved from 3.94.2 to 3.95.0; the demo runs Next.js 16.5.1, was 16.4.6). Payload 3.95 needs no new migration. No change to the plugin itself.
+- Updated `node-html-parser` to 9.0.17 (was 9.0.7). The development setup forces `dompurify` 3.5.1 or newer (was 3.4.17; security advisory).
+
+### Fixed
+
+- The demo has the migration for the four Supertext languages added in 1.1.0 (`id`, `ro`, `th`, `vi`); without it they couldn't be saved in *Supertext settings*. On a SQL database (Postgres, SQLite) your project needs the same: if you updated to 1.1.0 without creating a migration, run `npx payload migrate:create` once.
+
 ## [1.1.0] - 2026-11-26
 
 ### Added

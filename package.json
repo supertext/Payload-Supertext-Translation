@@ -58,23 +58,23 @@
     "react": "^19.0.0"
   },
   "dependencies": {
-    "node-html-parser": "^9.0.7"
+    "node-html-parser": "^9.0.17"
   },
   "devDependencies": {
-    "@payloadcms/db-sqlite": "^3.94.2",
-    "@payloadcms/richtext-lexical": "^3.94.2",
-    "@payloadcms/translations": "^3.94.2",
-    "@payloadcms/ui": "^3.94.2",
+    "@payloadcms/db-sqlite": "^3.95.0",
+    "@payloadcms/richtext-lexical": "^3.95.0",
+    "@payloadcms/translations": "^3.95.0",
+    "@payloadcms/ui": "^3.95.0",
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
-    "payload": "^3.94.2",
+    "payload": "^3.95.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "happy-dom": "^21.0.4"
   }
 }

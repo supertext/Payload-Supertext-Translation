@@ -14,22 +14,22 @@
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload"
   },
   "dependencies": {
-    "@payloadcms/db-postgres": "^3.94.2",
-    "@payloadcms/next": "3.94.2",
-    "@payloadcms/richtext-lexical": "3.94.2",
-    "@payloadcms/translations": "^3.94.2",
-    "@payloadcms/ui": "3.94.2",
+    "@payloadcms/db-postgres": "^3.95.0",
+    "@payloadcms/next": "3.95.0",
+    "@payloadcms/richtext-lexical": "3.95.0",
+    "@payloadcms/translations": "^3.95.0",
+    "@payloadcms/ui": "3.95.0",
     "cross-env": "^10.1.0",
-    "graphql": "^16.8.1",
-    "next": "16.4.6",
-    "payload": "3.94.2",
+    "graphql": "^16.15.0",
+    "next": "16.5.1",
+    "payload": "3.95.0",
     "payload-supertext-translation": "file:./vendor/payload-supertext-translation.tgz",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
-    "@types/react": "19.3.1",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "typescript": "7.0.2"
   },
