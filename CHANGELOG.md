@@ -6,8 +6,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ### Changed
 
-- Tested with Payload 3.95 (development setup and demo moved from 3.94.2 to 3.95.0; the demo runs Next.js 16.5.1, was 16.4.6). Payload 3.95 needs no new migration. No change to the plugin itself.
-- Updated `node-html-parser` to 9.0.17 (was 9.0.7). The development setup forces `dompurify` 3.5.1 or newer (was 3.4.17; security advisory).
+- Tested with Payload 3.96 (development setup and demo moved from 3.94.2 to 3.96.0; the demo runs Next.js 16.5.2, was 16.4.6). Payload 3.95 and 3.96 need no new migration. No change to the plugin itself.
+- Updated `node-html-parser` to 9.0.22 (was 9.0.7). The development setup forces `dompurify` 3.5.1 or newer (was 3.4.17; security advisory).
 
 ### Fixed
 
