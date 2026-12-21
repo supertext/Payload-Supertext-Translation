@@ -25,9 +25,9 @@ import type { Extension, KeyCheck, LanguageMapping, PingResponse, ReporterOption
 import { apiKeyFingerprint, SupertextClient } from './vendor/supertext-sdk/v1/index.js'
 import type { SupertextClientOptions } from './vendor/supertext-sdk/v1/index.js'
 import { SDK_VERSION } from './vendor/supertext-sdk/version.js'
-import { payloadVersion, PLUGIN_NAME, pluginVersion, userAgent } from './versions.js'
+import { payloadVersion, PLUGIN_NAME, PLUGIN_SLUG, pluginVersion, userAgent } from './versions.js'
 
-export { PLUGIN_NAME }
+export { PLUGIN_NAME, PLUGIN_SLUG }
 /** Key of the reporter's state in Payload's key-value store. */
 export const STATE_KEY = 'supertext-reporter'
 /** The ping endpoint, below Payload's API route (`/api/supertext/ping`). */
@@ -115,7 +115,7 @@ export class Reporting {
 
   /** The ping route's answer (404 while reports are off). */
   ping(challenge: unknown): PingResponse {
-    return pingResponse(typeof challenge === 'string' ? challenge : null, { enabled: this.enabled, plugin: PLUGIN_NAME })
+    return pingResponse(typeof challenge === 'string' ? challenge : null, { enabled: this.enabled, plugin: PLUGIN_SLUG })
   }
 
   /** The absolute ping URL for a site URL. */
@@ -135,7 +135,7 @@ export class Reporting {
       callbackUrl: this.callbackUrl(payload, url),
       enabled: this.enabled,
       keyChecker: { check: (apiKey) => new SupertextClient(apiKey, clientOptions).checkApiKey(), fingerprint: apiKeyFingerprint },
-      plugin: { name: PLUGIN_NAME, version: pluginVersion() ?? '0.0.0' },
+      plugin: { name: PLUGIN_SLUG, version: pluginVersion() ?? '0.0.0' },
       siteUrl: url,
       sdkVersion: SDK_VERSION,
       system: { name: 'Payload', version: payloadVersion() },

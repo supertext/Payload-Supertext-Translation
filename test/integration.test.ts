@@ -373,7 +373,7 @@ describe('with a real Payload instance', () => {
       const ok = await ping.handler({ payload, searchParams: new URLSearchParams('challenge=abcdefghijklmnop'), user: null } as never)
       expect(ok.status).toBe(200)
       expect(ok.headers.get('cache-control')).toBe('no-store')
-      expect(await ok.json()).toEqual({ challenge: 'abcdefghijklmnop', ok: true, plugin: 'Payload-Supertext-Translation' })
+      expect(await ok.json()).toEqual({ challenge: 'abcdefghijklmnop', ok: true, plugin: 'payload-supertext-translation' })
       const bad = await ping.handler({ payload, searchParams: new URLSearchParams('challenge=<script>'), user: null } as never)
       expect(bad.status).toBe(400)
       vi.stubEnv('SUPERTEXT_VERSION_REPORTS', '0')
@@ -406,7 +406,7 @@ describe('with a real Payload instance', () => {
         api_key_configured: true,
         callback: { url: 'https://cms.example.ch/api/supertext/ping' },
         event: 'installed',
-        plugin: { name: 'Payload-Supertext-Translation', version: body.version },
+        plugin: { name: 'payload-supertext-translation', version: body.version },
         schema: 1,
         site_url: 'https://cms.example.ch',
         system: { name: 'Payload' },

@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url'
 export const PACKAGE_NAME = 'payload-supertext-translation'
 /** The plugin's GitHub repository name (the center reads its releases from there). */
 export const PLUGIN_NAME = 'Payload-Supertext-Translation'
+/** The plugin's slug for Supertext Plugin Health: its GitHub repository name in lower case (integrations-demo-assets → DEMOS.md). */
+export const PLUGIN_SLUG = 'payload-supertext-translation'
 
 const readVersion = (file: string, name: string): string | null => {
   try {
