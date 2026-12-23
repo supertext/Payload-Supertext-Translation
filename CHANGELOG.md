@@ -7,7 +7,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Changed
 
 - Version reports and the ping answer name the plugin by its slug, `payload-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Payload-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
-- Tested with Payload 3.96 (development setup and demo moved from 3.94.2 to 3.96.0; the demo runs Next.js 16.5.2, was 16.4.6). Payload 3.95 and 3.96 need no new migration. No change to the plugin itself.
+- Tested with Payload 3.97 (development setup and demo moved from 3.94.2 to 3.97.0, which has security fixes; the demo runs Next.js 16.5.3, was 16.4.6). Payload 3.95 to 3.97 need no new migration on SQL databases (3.97 moves the MongoDB adapter to Mongoose 9: see Payload's release notes). No change to the plugin itself.
 - Updated `node-html-parser` to 9.0.22 (was 9.0.7). The development setup forces `dompurify` 3.5.1 or newer (was 3.4.17; security advisory).
 
 ### Fixed
