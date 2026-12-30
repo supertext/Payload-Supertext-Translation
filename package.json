@@ -58,7 +58,7 @@
     "react": "^19.0.0"
   },
   "dependencies": {
-    "node-html-parser": "^9.0.22"
+    "node-html-parser": "^9.1.0"
   },
   "devDependencies": {
     "@payloadcms/db-sqlite": "^3.97.0",
